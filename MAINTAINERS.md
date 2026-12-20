@@ -16,4 +16,5 @@ This list is automatically generated from GitHub repository contributor data.
 
 <!-- BEGIN CONTRIBUTORS -->
 - [@hanzeroe-lang](https://github.com/hanzeroe-lang)
+- [@murungiusa-commits](https://github.com/murungiusa-commits)
 <!-- END CONTRIBUTORS -->
